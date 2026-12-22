@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- noisy dots resolving into a square: "noise -> image" -->
+    <path android:fillColor="#FFFFFF" android:pathData="M34,34h40v40h-40z" />
+    <path android:fillColor="#7C5CFF" android:pathData="M40,40h12v12h-12z" />
+    <path android:fillColor="#7C5CFF" android:pathData="M56,56h12v12h-12z" />
+    <path android:fillColor="#B9A8FF" android:pathData="M56,40h12v12h-12z" />
+    <path android:fillColor="#B9A8FF" android:pathData="M40,56h12v12h-12z" />
+</vector>
